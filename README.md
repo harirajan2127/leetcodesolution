@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/harirajan2127/leetcodesolution/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/harirajan2127/leetcodesolution/tree/master/0125-valid-palindrome) |
+| [0412-fizz-buzz](https://github.com/harirajan2127/leetcodesolution/tree/master/0412-fizz-buzz) |
 ## Array
 |  |
 | ------- |
@@ -26,10 +27,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/harirajan2127/leetcodesolution/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/harirajan2127/leetcodesolution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/harirajan2127/leetcodesolution/tree/master/2235-add-two-integers) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/harirajan2127/leetcodesolution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/harirajan2127/leetcodesolution/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
