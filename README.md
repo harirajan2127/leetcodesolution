@@ -23,4 +23,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/harirajan2127/leetcodesolution/tree/master/0020-valid-parentheses) |
+## Math
+|  |
+| ------- |
+| [2235-add-two-integers](https://github.com/harirajan2127/leetcodesolution/tree/master/2235-add-two-integers) |
 <!---LeetCode Topics End-->
